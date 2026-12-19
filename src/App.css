@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+  }
+  
+  .app-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .joke-card {
+    width: 100%;
+    max-width: 520px;
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  }
+  
+  .joke-card h1 {
+    font-size: 32px;
+    color: #222222;
+    margin-bottom: 12px;
+  }
+  
+  .description {
+    color: #777777;
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+  
+  button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+  }
+  
+  button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+  
+  .empty-message {
+    margin-top: 25px;
+    color: #888888;
+    font-size: 15px;
+  }
+  
+  .joke-content {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f1f5f9;
+    border-radius: 9px;
+    line-height: 1.7;
+    color: #333333;
+  }
+  
+  .joke-content p + p {
+    margin-top: 15px;
+    font-weight: 600;
+  }
+  
+  .error-section {
+    margin-top: 25px;
+  }
+  
+  .error-section p {
+    color: #dc2626;
+    margin-bottom: 15px;
+  }
+  
+  @media (max-width: 480px) {
+    .joke-card {
+      padding: 30px 20px;
+    }
+  
+    .joke-card h1 {
+      font-size: 27px;
+    }
+  }
